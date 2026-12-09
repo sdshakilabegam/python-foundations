@@ -226,3 +226,130 @@ Invalid operation
 - Made decisions with `if / elif / else`.
 - Wrote and tested 3 programs: even or odd, largest of two numbers, simple calculator.
 - GitHub commit ID: 1190961
+
+---
+
+# Python Notes - Day 3 (Wednesday, 9 December 2026)
+
+Topic: loops - for, while and range
+
+## 1. What is a loop?
+
+- A loop repeats a block of code many times, so we do not write the same line again and again.
+- Python has two main loops: `for` and `while`.
+
+## 2. range()
+
+- `range()` gives a series of numbers.
+- `range(1, 11)` gives 1, 2, 3, ... 10.
+- The start number is included. The end number is **not** included.
+- `range(5)` starts from 0 and gives 0, 1, 2, 3, 4.
+
+## 3. for loop
+
+- Repeats the code once for each number in a range.
+- The variable (like `i`) takes the next number each time.
+
+```python
+for i in range(1, 4):
+    print(i)
+```
+
+Output:
+
+```
+1
+2
+3
+```
+
+## 4. while loop
+
+- Repeats the code as long as its condition is True.
+- The variable used in the condition must change inside the loop, or the loop never stops.
+
+```python
+i = 1
+while i <= 3:
+    print(i)
+    i = i + 1
+```
+
+## 5. for vs while
+
+| for loop                                   | while loop                                          |
+| ------------------------------------------ | --------------------------------------------------- |
+| Used when we know how many times to repeat | Used when we repeat until a condition becomes False |
+| Gets its numbers from range()              | Needs a variable that we update ourselves           |
+
+## 6. Rules
+
+- The `for` and `while` lines end with a colon `:`
+- The lines inside the loop are indented by 4 spaces.
+- The loop stops when the range ends, or when the while condition becomes False.
+
+## 7. Program 7 - Print 1 to 10
+
+```python
+for i in range(1, 11):
+    print(i)
+```
+
+- `range(1, 11)` gives the numbers 1 to 10, and `print(i)` shows each one.
+
+Output: the numbers 1 to 10, one per line.
+
+## 8. Program 8 - Multiplication table of a number
+
+```python
+num = int(input("Enter a number: "))
+
+for i in range(1, 11):
+    print(num, "x", i, "=", num * i)
+```
+
+- The number is read with `input()` and `int()`.
+- The loop runs for i = 1 to 10 and prints `num x i = result`.
+
+Sample run (input 5):
+
+```
+5 x 1 = 5
+5 x 2 = 10
+...
+5 x 10 = 50
+```
+
+## 9. Program 9 - Sum of 1 to 10
+
+```python
+total = 0
+i = 1
+
+while i <= 10:
+    total = total + i
+    i = i + 1
+
+print("Sum of 1 to 10 =", total)
+```
+
+- `total` starts at 0 and keeps the running sum.
+- Each time, `i` is added to `total`, and then `i` goes up by 1.
+- When `i` becomes 11, the condition is False and the loop stops.
+
+Output: `Sum of 1 to 10 = 55`
+
+## 10. Common errors and mistakes
+
+| Problem                         | Cause                                         | Fix                                                |
+| ------------------------------- | --------------------------------------------- | -------------------------------------------------- |
+| Infinite loop                   | The variable in a while loop is never updated | Update it inside the loop. Press Ctrl + C to stop. |
+| Output stops at 9 instead of 10 | The end number of range() is not included     | Use `range(1, 11)`                                 |
+| IndentationError                | Lines inside the loop are not indented        | Indent by 4 spaces                                 |
+| SyntaxError                     | Colon missing after `for` or `while`          | Add the colon                                      |
+
+## 11. Summary of today
+
+- Learned `range()`, the `for` loop and the `while` loop.
+- Wrote and tested 3 programs: print 1 to 10, multiplication table, sum of 1 to 10.
+- Learned how to stop an infinite loop with Ctrl + C.
