@@ -353,3 +353,152 @@ Output: `Sum of 1 to 10 = 55`
 - Learned `range()`, the `for` loop and the `while` loop.
 - Wrote and tested 3 programs: print 1 to 10, multiplication table, sum of 1 to 10.
 - Learned how to stop an infinite loop with Ctrl + C.
+
+---
+
+# Python Notes - Day 4 (Thursday, 10 December 2026)
+
+Topic: lists - create, add, remove, loop through a list
+
+## 1. What is a list?
+
+- A list stores many values in one variable.
+- It is written inside square brackets, with items separated by commas.
+- A list can hold numbers, text, or both.
+
+```python
+marks = [78, 85, 90, 67, 88]
+fruits = ["apple", "banana", "mango"]
+```
+
+## 2. Index
+
+- Every item has a position called an index.
+- The index starts at **0**, not 1.
+- `fruits[0]` is "apple", `fruits[1]` is "banana", and `fruits[2]` is "mango".
+
+## 3. List operations
+
+| Operation    | Code                           | What it does              |
+| ------------ | ------------------------------ | ------------------------- |
+| Create       | `fruits = ["apple", "banana"]` | Makes a list              |
+| Add          | `fruits.append("orange")`      | Adds an item at the end   |
+| Remove       | `fruits.remove("banana")`      | Removes that item         |
+| Get one item | `fruits[0]`                    | Gives the first item      |
+| Count items  | `len(fruits)`                  | Gives the number of items |
+
+## 4. Looping through a list
+
+- A `for` loop takes each item of the list one by one.
+
+```python
+for f in fruits:
+    print(f)
+```
+
+## 5. Practice file - lists_practice.py
+
+```python
+fruits = ["apple", "banana", "mango"]
+print(fruits)
+
+fruits.append("orange")
+print(fruits)
+
+fruits.remove("banana")
+print(fruits)
+
+print(fruits[0])
+print(len(fruits))
+
+for f in fruits:
+    print(f)
+```
+
+Output:
+
+```
+['apple', 'banana', 'mango']
+['apple', 'banana', 'mango', 'orange']
+['apple', 'mango', 'orange']
+apple
+3
+apple
+mango
+orange
+```
+
+## 6. Program 10 - Total and average of 5 marks
+
+```python
+marks = [78, 85, 90, 67, 88]
+
+total = 0
+for m in marks:
+    total = total + m
+
+average = total / len(marks)
+
+print("Marks:", marks)
+print("Total =", total)
+print("Average =", average)
+```
+
+- `total` starts at 0 and each mark is added to it inside the loop.
+- Average = total / number of marks = 408 / 5 = 81.6.
+- `len(marks)` gives the number of marks, so the program works for any list size.
+
+Output:
+
+```
+Marks: [78, 85, 90, 67, 88]
+Total = 408
+Average = 81.6
+```
+
+## 7. Program 11 - Largest number in a list
+
+```python
+numbers = [12, 45, 7, 89, 23]
+
+largest = numbers[0]
+for n in numbers:
+    if n > largest:
+        largest = n
+
+print("Numbers:", numbers)
+print("Largest =", largest)
+```
+
+- `largest` starts as the first number in the list.
+- The loop checks every number. If a number is bigger than `largest`, it becomes the new `largest`.
+- Steps: 12, then 45 is bigger, then 7 is not, then 89 is bigger, then 23 is not. Final answer: 89.
+
+Output:
+
+```
+Numbers: [12, 45, 7, 89, 23]
+Largest = 89
+```
+
+## 8. Shortcuts (for knowledge)
+
+- `sum(marks)` gives the total of a list of numbers.
+- `max(numbers)` gives the largest number.
+- We used loops today to understand how they work.
+
+## 9. Common errors
+
+| Error         | Cause                                                              | Fix                                      |
+| ------------- | ------------------------------------------------------------------ | ---------------------------------------- |
+| IndexError    | Used an index that does not exist, like `fruits[5]` in a list of 3 | Use an index from 0 to len - 1           |
+| ValueError    | `remove()` was given an item that is not in the list               | Check that the item is in the list first |
+| SyntaxError   | A bracket or comma is missing in the list                          | Check the brackets and commas            |
+| Wrong average | Divided by a fixed number instead of `len()`                       | Use `total / len(marks)`                 |
+
+## 10. Summary of today
+
+- Learned to create a list, add and remove items, and loop through a list.
+- Learned that the index starts from 0.
+- Wrote and tested 2 programs: total and average of marks, largest number in a list.
+- Made a practice file for list basics.
