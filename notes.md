@@ -502,3 +502,55 @@ Largest = 89
 - Learned that the index starts from 0.
 - Wrote and tested 2 programs: total and average of marks, largest number in a list.
 - Made a practice file for list basics.
+
+## Day 5 - Revision and Functions (Fri 11 Dec 2026)
+
+### Function
+
+- A function is a named block of code that we write once and use many times.
+- Defined with `def`, followed by the name, brackets and a colon.
+- The code inside is indented by 4 spaces.
+- The function runs only when we call it by its name.
+
+### Parameters and return
+
+- Parameters are the values we pass into the brackets, like `name` or `marks`.
+- `return` sends a result back to the place where the function was called.
+- `print` only shows a value on the screen. `return` gives the value back so it can be stored in a variable.
+
+### Examples
+
+def greet(name):
+print("Hello,", name)
+
+def add(a, b):
+return a + b
+
+result = add(5, 3) # result is 8
+
+### Programs rewritten with functions
+
+- program12.py: Program 10 (average of marks) using calculate_average(marks).
+- program13.py: Program 11 (largest number) using find_largest(numbers).
+- Output is the same as before. The code is now reusable.
+
+### Common errors
+
+- NameError: the function is called before it is defined.
+- IndentationError: the lines inside the function are not indented.
+- Function returns None: `return` is missing.
+- TypeError: wrong number of arguments given when calling.
+
+### Week 7 revision
+
+- Mon: print, variables, data types
+- Tue: input, operators, if/elif/else
+- Wed: loops (for, while, range)
+- Thu: lists
+- Fri: functions
+
+### Summary
+
+- Learned def, parameters and return.
+- Rewrote 2 programs using functions.
+- Created the README for the week.
