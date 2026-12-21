@@ -1,0 +1,11 @@
+word = "python"
+print(word.upper())
+print(word.capitalize())
+print(len(word))
+print(word[0])
+print(word[0:3])
+print(word[-1])
+print(word[::-1])
+print("  hello world  ".strip())
+print("hello world".replace("world", "python"))
+print("a,b,c".split(","))

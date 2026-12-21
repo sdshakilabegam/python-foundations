@@ -554,3 +554,41 @@ result = add(5, 3) # result is 8
 - Learned def, parameters and return.
 - Rewrote 2 programs using functions.
 - Created the README for the week.
+
+## Week 9 - Day 1 - Strings and Dictionaries (Mon 21 Dec 2026)
+
+### Strings
+
+- A string is text inside quotes. Each character has an index starting from 0.
+- Slicing: word[0:3] gives characters 0 to 2 (end index not included).
+- word[-1] gives the last character. word[::-1] reverses the string.
+- Methods: upper(), lower(), capitalize(), strip(), replace(), split(), len()
+
+### Dictionaries
+
+- A dictionary stores data as key : value pairs inside curly brackets { }.
+- Access: student["name"]
+- Add or update: student["year"] = 2 (adds if the key is new, updates if it exists)
+- Delete: del student["year"]
+- Loop: for key in student: print(key, student[key])
+- get() gives a default value if the key is missing, so there is no KeyError.
+
+### Programs
+
+- program14.py: reverse a word using slicing [::-1]
+- program15.py: count vowels using a loop and "in"
+- program16.py: student record dictionary (add, update, delete, loop)
+- program17.py: marks dictionary with total and average
+- program18.py: word count of a sentence using split() and a dictionary
+
+### Common errors
+
+- KeyError: the key does not exist in the dictionary (use get() or check first).
+- IndexError: string index out of range.
+- TypeError: strings cannot be changed by index, e.g. word[0] = "a".
+- Word count wrong: forgot lower(), so "The" and "the" count separately.
+
+### Summary
+
+- Learned string methods, slicing and dictionaries.
+- Wrote 2 practice files and 5 programs.
