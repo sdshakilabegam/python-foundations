@@ -592,3 +592,47 @@ result = add(5, 3) # result is 8
 
 - Learned string methods, slicing and dictionaries.
 - Wrote 2 practice files and 5 programs.
+
+## Week 9 - Day 2 - Files and JSON (Tue 22 Dec 2026)
+
+### Text files
+
+- open("name", "w") writes (creates the file, or erases an old one).
+- open("name", "r") reads. open("name", "a") appends to the end.
+- Best practice: with open(...) as file: it closes the file automatically.
+- file.write(text) writes. Use \n for a new line.
+- file.read() gives all the text. file.readlines() gives a list of lines.
+
+### JSON
+
+- JSON is a text format to store data. It looks like a Python dictionary.
+- import json is needed first.
+- json.dump(data, file) saves a dictionary to a file. indent=4 makes it neat.
+- json.load(file) reads the file back as a dictionary.
+
+### try / except
+
+- The code in try runs normally. If an error happens, the except block runs instead of crashing.
+- FileNotFoundError: the file does not exist.
+- ValueError: wrong type of value, like int("abc").
+- ZeroDivisionError: dividing by zero.
+
+### Programs
+
+- program19.py: write a text file and read it back
+- program20.py: count lines in the file
+- program21.py: save a dictionary to student.json
+- program22.py: load the JSON file and print it
+
+### Common errors
+
+- FileNotFoundError: reading before the file is created (run program19 first).
+- Forgot "w" mode, so nothing was written.
+- Used json.load on a file opened in "w" mode (io.UnsupportedOperation).
+- JSONDecodeError: the JSON file is empty or has wrong syntax.
+
+### Summary
+
+- Learned to read and write text files, and to save and load JSON.
+- Used try/except to handle errors.
+- Wrote 1 practice file and 4 programs.
