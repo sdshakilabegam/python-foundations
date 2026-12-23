@@ -636,3 +636,44 @@ result = add(5, 3) # result is 8
 - Learned to read and write text files, and to save and load JSON.
 - Used try/except to handle errors.
 - Wrote 1 practice file and 4 programs.
+
+## Week 9 - Day 3 - Mini Project: Contact Book (Wed 23 Dec 2026)
+
+### Project
+
+- A menu-driven Contact Book that adds, views, searches and deletes contacts.
+- Contacts are stored in contacts.json using json.dump and json.load.
+- Files: contact_book/contact_book.py and contact_book/README.md
+
+### Design
+
+- Contacts are stored in a dictionary: name -> {"phone": ..., "email": ...}
+- Each feature is a separate function, so the code is easy to read and fix.
+- The menu runs inside a while True loop and stops with break when the user chooses 5.
+
+### Functions
+
+- load_contacts(): reads the JSON file. Returns an empty dictionary if the file is missing or empty.
+- save_contacts(contacts): writes the dictionary to the JSON file.
+- find_name(contacts, name): finds a name ignoring capital and small letters.
+- add_contact(): asks for name, phone, email. Stops duplicates and empty names.
+- view_contacts(): prints all contacts with numbers.
+- search_contact(): partial match using "in" and lower().
+- delete_contact(): removes a contact with del and saves.
+- main(): shows the menu and calls the functions.
+
+### Concepts used
+
+- Functions with parameters and return, dictionaries, loops, strings, JSON files, try/except.
+
+### Common errors
+
+- FileNotFoundError / JSONDecodeError: handled in load_contacts with try/except.
+- Contacts lost after exit: forgot to call save_contacts after adding or deleting.
+- KeyError: used a name that is not in the dictionary (find_name checks first).
+- Running the program from the wrong folder creates contacts.json in the wrong place.
+
+### Summary
+
+- Built a complete mini project using functions and JSON.
+- Wrote a README with setup steps and sample output.
