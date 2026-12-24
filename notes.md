@@ -677,3 +677,17 @@ result = add(5, 3) # result is 8
 
 - Built a complete mini project using functions and JSON.
 - Wrote a README with setup steps and sample output.
+
+## Week 9 - Day 4 - Virtual Environment and Public API (Thu 24 Dec 2026)
+
+- Virtual environment: a private Python space for one project (python3 -m venv venv, source venv/bin/activate)
+- pip: installs packages (pip install requests, pip list, pip freeze > requirements.txt)
+- requests: library to call an API (requests.get(url))
+- API: a way for programs to talk to each other. JSON data is returned.
+- response.status_code: 200 means OK, 404 means not found
+- response.json(): converts the JSON reply into a Python dictionary
+- raise_for_status(): raises an error if the status is 4xx or 5xx
+- timeout=10: stops waiting after 10 seconds
+- Errors handled: ConnectionError, Timeout, HTTPError, RequestException
+- Nested data: data["address"]["city"]
+- Summary: called one free public API, printed selected fields and handled errors with try/except. Commit ID: **\_\_**
