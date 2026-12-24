@@ -691,3 +691,15 @@ result = add(5, 3) # result is 8
 - Errors handled: ConnectionError, Timeout, HTTPError, RequestException
 - Nested data: data["address"]["city"]
 - Summary: called one free public API, printed selected fields and handled errors with try/except. Commit ID: **\_\_**
+
+## Week 9 - Day 4 - FastAPI Introduction (Thu 24 Dec 2026)
+
+- API: a way for programs to talk to each other. FastAPI is a Python framework to build APIs.
+- Uvicorn: the server that runs the FastAPI app (uvicorn main:app --reload)
+- app = FastAPI() creates the app
+- @app.get("/contacts") is a decorator. It links a URL to the function below it.
+- Path parameter: /contacts/{name} takes the name from the URL
+- HTTPException(status_code=404, detail=...) returns an error to the client
+- Swagger docs: automatic page at /docs to test the endpoints
+- Endpoints: GET /contacts (all contacts), GET /contacts/{name} (one contact)
+- Summary: built a small API that returns the Contact Book data and tested it in Swagger. Commit ID: **\_\_**

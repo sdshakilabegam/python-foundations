@@ -2,5 +2,9 @@
     "Rahman": {
         "phone": "9123456780",
         "email": "rahman@example.com"
+    },
+    "Ammu": {
+        "phone": "9876543210",
+        "email": "ammu@example.com"
     }
 }
